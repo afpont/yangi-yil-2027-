@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yangi Yil 2027 — Taklifnoma</title>
+<meta name="claude:search" content="An animated New Year 2027 greeting invitation in Uzbek. Open the envelope to reveal a gold and ivory card with fireworks, falling snow, gentle music and New Year wishes.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#060915;--bg2:#121a36;--gold:#d9b66a;--light:#fbe9b7;--white:#fbf7ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{min-height:100%;background:radial-gradient(ellipse at 50% 0,var(--bg2),var(--bg) 65%) fixed var(--bg);color:var(--white);font-family:'Cormorant Garamond',Georgia,serif;text-align:center;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:64px 16px 32px}
+.year{font-size:clamp(6rem,30vw,13rem);font-weight:600;line-height:.95;letter-spacing:.02em;font-variant-numeric:lining-nums;background:linear-gradient(105deg,#9a7430 0,#d9b66a 25%,#fff6d8 45%,#c99e4b 60%,#fbe9b7 80%,#9a7430);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 28px #d9b66a55);animation:foil 7s linear infinite,rise 1.6s ease both}
+@keyframes foil{to{background-position:-250% 0}}
+@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.94)}}
+.sub{font-style:italic;font-size:1.35rem;color:var(--light);margin:4px 0 34px;animation:rise 1.6s .3s ease both}
+.env{position:relative;width:min(330px,88vw);aspect-ratio:3/2;perspective:900px;cursor:pointer;animation:rise 1.4s .5s ease both;transition:transform 1s ease,opacity .7s}
+.env>*{position:absolute;inset:0;border-radius:6px}
+.back{background:#8d6b2f;box-shadow:0 30px 70px #000a,0 0 60px #d9b66a30}
+.letter{inset:10px 16px;background:var(--white);color:#5d471c;display:grid;place-content:center;font-size:2rem;font-weight:600;z-index:1;transition:transform 1s .65s cubic-bezier(.2,.8,.2,1)}
+.front{z-index:2;background:linear-gradient(160deg,#f3dfa9,#c9a056);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
+.flap{z-index:3;transform-origin:top;transition:transform .7s,z-index 0s .35s;height:100%;filter:drop-shadow(0 5px 5px #0005)}
+.flap i{position:absolute;inset:0;background:linear-gradient(#fff0c4,#d5ae62);clip-path:polygon(0 0,100% 0,50% 60%)}
+.seal{position:absolute;left:50%;top:58%;translate:-50% -50%;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#24325f,#0a1028);border:2px solid var(--light);color:var(--light);font-size:2rem;font-weight:600}
+.open .flap{transform:rotateX(180deg);z-index:0}
+.open .letter{transform:translateY(-62%)}
+.env.gone{opacity:0;transform:translateY(60px) scale(.9)}
+button{font:600 1rem 'Manrope',system-ui,sans-serif;cursor:pointer;border-radius:50px;border:1px solid var(--gold);padding:15px 34px;background:linear-gradient(120deg,#f8e4ab,#c79c4d);color:#14100a;box-shadow:0 8px 30px #d9b66a44;transition:transform .25s,box-shadow .25s}
+button:hover{transform:translateY(-2px);box-shadow:0 12px 40px #d9b66a77}
+button:focus-visible,.env:focus-visible{outline:3px solid #fff;outline-offset:4px}
+#openBtn{margin-top:38px;animation:rise 1.4s .8s ease both}
+[hidden]{display:none!important}
+#cardView{width:100%;display:flex;flex-direction:column;align-items:center}
+#cardView .year{font-size:clamp(5rem,24vw,9rem);margin-bottom:14px}
+.card{position:relative;width:min(560px,100%);padding:48px 26px 38px;border-radius:220px 220px 14px 14px;background:linear-gradient(#141c3bee,#090e20f2);border:1px solid var(--gold);box-shadow:0 30px 90px #000b,0 0 70px #d9b66a2b;animation:unfold 1.5s .2s cubic-bezier(.2,.8,.2,1) both}
+.card::before{content:"";position:absolute;inset:8px;border:1px solid #d9b66a66;border-radius:212px 212px 8px 8px;pointer-events:none}
+@keyframes unfold{from{opacity:0;transform:perspective(900px) rotateX(35deg) translateY(80px)}}
+.card h1{font-size:2rem;font-weight:600;color:var(--light);margin:14px 0 20px;line-height:1.2}
+.card p{font-size:1.3rem;line-height:1.55;margin:0 auto 16px;max-width:28ch;animation:rise 1s ease both}
+.card p:nth-of-type(1){animation-delay:.7s}.card p:nth-of-type(2){animation-delay:1s}.card p:nth-of-type(3){animation-delay:1.3s}.card p:nth-of-type(4){animation-delay:1.6s;font-weight:600;color:var(--light);font-size:1.5rem}
+.sign{margin-top:30px;border-top:1px solid #d9b66a66;padding-top:18px;font-style:italic;font-size:1.2rem}
+.sign b{display:block;font-style:normal;font-size:2rem;letter-spacing:.14em;color:var(--gold);margin-top:4px}
+#wishBtn{margin-top:28px}
+#sound{position:fixed;z-index:8;right:14px;top:calc(env(safe-area-inset-top,0px) + 12px);padding:9px 16px;font-size:.85rem;background:#0b1129cc;color:var(--light);box-shadow:none}
+dialog{margin:auto;width:min(420px,calc(100% - 32px));padding:34px 26px 28px;background:#0d142d;color:var(--white);border:1px solid var(--gold);border-radius:18px;text-align:center;font-family:inherit}
+dialog::backdrop{background:#02040acc}
+dialog h2{color:var(--light);font-size:1.8rem}
+#wish{font-size:1.55rem;line-height:1.45;margin:22px 0 26px;min-height:6em;display:grid;place-items:center;animation:rise .7s ease}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.row button{padding:12px 22px}
+.ghost{background:none;color:var(--light);box-shadow:none}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<button id="sound" hidden aria-pressed="false">🔊 Musiqa</button>
+<main>
+  <section id="envView">
+    <div class="year" aria-label="2027">2027</div>
+    <p class="sub">Siz uchun maxsus taklifnoma</p>
+    <div style="display:flex;flex-direction:column;align-items:center">
+      <div class="env" id="env" role="button" tabindex="0" aria-label="Konvertni ochish">
+        <div class="back"></div><div class="letter">2027</div><div class="front"></div>
+        <div class="flap"><i></i><span class="seal">N</span></div>
+      </div>
+      <button id="openBtn">Taklifnomani ochish</button>
+    </div>
+  </section>
+  <section id="cardView" hidden>
+    <div class="year" aria-hidden="true">2027</div>
+    <article class="card">
+      <h1>Assalomu alaykum!</h1>
+      <p>Sizni kirib kelayotgan 2027-YANGI YIL bilan chin qalbimdan tabriklayman!</p>
+      <p>Yangi yil hayotingizga cheksiz quvonch, mustahkam sog‘lik, oilaviy baxt, omad va ulkan muvaffaqiyatlar olib kelsin.</p>
+      <p>Barcha ezgu niyatlaringiz amalga oshsin. Har bir kuningiz unutilmas lahzalar va go‘zal xotiralarga boy bo‘lsin!</p>
+      <p>Yangi yilingiz muborak bo‘lsin!</p>
+      <div class="sign">With best wishes,<b>NAVRO‘ZBEK</b></div>
+    </article>
+    <button id="wishBtn">Yangi yil tilaklari</button>
+  </section>
+</main>
+<dialog id="dlg" aria-labelledby="wt">
+  <h2 id="wt">Sizga tilagim</h2>
+  <div id="wish" aria-live="polite"></div>
+  <div class="row"><button id="next">Yana bir tilak</button><button id="close" class="ghost">Yopish</button></div>
+</dialog>
+<script>
+const $=id=>document.getElementById(id),cv=$('sky'),g=cv.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,snow=[],dust=[],sparks=[],last=0;
+function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
+  const n=Math.min(150,W/6|0);
+  snow=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2+.5,v:Math.random()*.7+.3,p:Math.random()*7}));
+  dust=Array.from({length:n/3|0},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.6,p:Math.random()*7}));}
+addEventListener('resize',size);size();
+function dot(x,y,r,c,a){g.globalAlpha=a;g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+function burst(x=W*(.12+Math.random()*.76),y=H*(.08+Math.random()*.35)){
+  if(calm)return;
+  const c=['#ffe6a3','#e2b857','#ffffff','#f6c98a'][Math.random()*4|0];
+  for(let i=0;i<70;i++){const a=i/70*6.283,s=(Math.random()*.4+.6)*(i%2?4.2:2.6);sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c})}}
+function frame(t){
+  const k=Math.min((t-last)/16.7||1,3);last=t;g.clearRect(0,0,W,H);
+  for(const f of snow){if(!calm){f.y+=f.v*k;f.x+=Math.sin(t/900+f.p)*.35*k;if(f.y>H){f.y=-4;f.x=Math.random()*W}}dot(f.x,f.y,f.r,'#fff',.6)}
+  for(const d of dust){if(!calm){d.y-=.25*k;if(d.y<0)d.y=H}const a=.35+.35*Math.sin(t/500+d.p);dot(d.x,d.y,d.r*3,'#e2b857',a*.18);dot(d.x,d.y,d.r,'#ffe6a3',a)}
+  sparks=sparks.filter(s=>s.l>0);
+  for(const s of sparks){const ox=s.x,oy=s.y;s.x+=s.vx*k;s.y+=s.vy*k;s.vx*=.97**k;s.vy=s.vy*.97**k+.04*k;s.l-=.012*k;
+    g.globalAlpha=Math.max(s.l,0);g.strokeStyle=s.c;g.lineWidth=2;g.beginPath();g.moveTo(ox-s.vx*2,oy-s.vy*2);g.lineTo(s.x,s.y);g.stroke()}
+  g.globalAlpha=1;requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+
+// Original soft bell melody, generated in the browser
+let ac,out,timer,step=0,muted=false;
+const tune=[659,784,880,1047,880,784,659,0,587,659,784,880,784,659,523,0],bass=[131,110,175,196];
+function bell(f,t,v,d){const o=ac.createOscillator(),a=ac.createGain();o.frequency.value=f;a.gain.setValueAtTime(.0001,t);a.gain.exponentialRampToValueAtTime(v,t+.02);a.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(a).connect(out);o.start(t);o.stop(t+d)}
+function tick(){if(ac.state!=='running')return;const t=ac.currentTime+.05,n=tune[step%16];
+  if(n){bell(n,t,.09,1.6);bell(n*2,t,.02,.8)}
+  if(step%4==0)bell(bass[(step/4)%4],t,.08,2.6);step++}
+function music(){try{ac=new(window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.connect(ac.destination);ac.resume();timer=setInterval(tick,430);$('sound').hidden=false}catch(e){}}
+$('sound').onclick=()=>{muted=!muted;out.gain.value=muted?0:1;if(!muted)ac.resume();$('sound').textContent=muted?'🔇 Musiqa':'🔊 Musiqa';$('sound').setAttribute('aria-pressed',muted)};
+document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():ac.resume()});
+
+let opened=false;
+function open(){if(opened)return;opened=true;music();$('env').classList.add('open');$('openBtn').style.visibility='hidden';
+  setTimeout(()=>$('env').classList.add('gone'),calm?100:2000);
+  setTimeout(()=>{$('envView').hidden=true;$('cardView').hidden=false;scrollTo(0,0);
+    for(let i=0;i<7;i++)setTimeout(burst,i*320);
+    setInterval(()=>{if(!document.hidden)burst()},2600)},calm?300:2700)}
+$('env').onclick=$('openBtn').onclick=open;
+$('env').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};
+
+const wishes=['Uyingizdan kulgi, dasturxoningizdan baraka arimasin.','Sog‘ligingiz mustahkam, ko‘nglingiz doim xotirjam bo‘lsin.','2027-yilda eng katta orzuingiz ro‘yobga chiqsin!','Ishlaringizda omad, har qadamingizda zafar yor bo‘lsin.','Yaqinlaringiz bilan o‘tkazgan har bir lahza baxtga to‘lsin.','Yangi marralar, yangi do‘stlar va yangi quvonchlar sizni kutsin.'];
+let w=0;
+function show(){const el=$('wish');el.textContent=wishes[w++%wishes.length];el.style.animation='none';el.offsetWidth;el.style.animation='';burst()}
+$('wishBtn').onclick=()=>{$('dlg').showModal();show()};
+$('next').onclick=show;
+$('close').onclick=()=>$('dlg').close();
+</script>
+</body>
+</html>
